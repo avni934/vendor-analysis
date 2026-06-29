@@ -143,7 +143,6 @@ This indicates premium products generate higher margins despite lower sales volu
 
 ![Dashboard Overview](dashboard.jpeg)
 ```
-
 ---
 
 # 📂 Repository Structure
@@ -159,39 +158,6 @@ This indicates premium products generate higher margins despite lower sales volu
 ├── dashboard.pbix           # Power BI dashboard
 └── README.md
 ```
-
----
-
-# 🚀 Getting Started
-
-## Clone the Repository
-
-```bash
-git clone https://github.com/yourusername/vendor-performance-analytics.git
-cd vendor-performance-analytics
-```
-
-## Install Dependencies
-
-```bash
-pip install pandas sqlalchemy matplotlib seaborn scipy
-```
-
-## Run ETL Pipeline
-
-```bash
-python scripts/ingestion_db.py
-```
-
-## Generate Vendor Summary
-
-```bash
-python scripts/get_vendor_summary.py
-```
-
-## Open Power BI Dashboard
-
-Open **dashboard.pbix** using **Power BI Desktop**.
 
 ---
 
