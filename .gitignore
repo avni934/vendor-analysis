@@ -1,0 +1,33 @@
+# Data
+data/
+
+# Database
+*.db
+inventory
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/data/
+*.db
+inventory
+logs/
+__pycache__/
+.ipynb_checkpoints/
+data/
+*.db
+inventory
+logs/
+__pycache__/
+.ipynb_checkpoints/
+data/
+*.db
+inventory
+logs/
+__pycache__/
+.ipynb_checkpoints/
